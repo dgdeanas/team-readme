@@ -2,7 +2,8 @@
 
 ## About
 
-CS3, 9-Lithium, Sir. Kyle
+De Anas - CS3, 9 Lithium and Caras - CS3, 9 Lithium
+Instructor : Sir Kyle
 
 ## Members
 
