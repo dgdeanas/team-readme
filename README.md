@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+CS3, 9-Lithium, Sir. Kyle
 
 ## Members
 
