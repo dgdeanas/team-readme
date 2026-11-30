@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+De Anas - CS3, 9 Lithium and Caras - CS3, 9 Lithium
 
 ## Members
 
