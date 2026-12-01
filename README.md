@@ -3,7 +3,7 @@
 ## About
 
 De Anas - CS3, 9 Lithium and Caras - CS3, 9 Lithium
-Instructor : Sir Kyle
+, Instructor : Sir Kyle
 
 ## Members
 
@@ -11,6 +11,12 @@ Instructor : Sir Kyle
 | ---- | ---- | -------- |
 | Dylan Gabriel C. De Anas | Person A | dgdeanas/Nuis |
 | Mars Lenar V. Caras | Person B | MolaveCaras/MarsCaras |
+
+## Tools
+
+- VsCode
+- GitHub
+- Google
 
 ## Meeting Schedule
 
@@ -26,6 +32,7 @@ Instructor : Sir Kyle
 | 8 | Subject 6 | Subject 6 |
 | 9 | Subject 7 | Subject 7 |
 | 10 | Subject 8 | Subject 8 |
+
 ## Contact
 
 Ask us questions through the Issues tab.
