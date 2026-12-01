@@ -1,5 +1,14 @@
 # Team Name
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Tools](#tools)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
 ## About
 
 De Anas - CS3, 9 Lithium and Caras - CS3, 9 Lithium
