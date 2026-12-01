@@ -12,6 +12,20 @@ Instructor : Sir Kyle
 | Dylan Gabriel C. De Anas | Person A | dgdeanas/Nuis |
 | Mars Lenar V. Caras | Person B | MolaveCaras/MarsCaras |
 
+## Meeting Schedule
+
+| **Period** | **Monday** | **Tuesday** |
+| 1 | Subject 1 | Subject 1 |
+| 2 | Subject 2 | Subject 2 |
+| 3 | Subject 3 | Subject 3 |
+| 4 | Recess | Recess |
+| 5 | **MEETING** | **MEETING** |
+| 6 | Subject 5 | Subject 5 |
+| 7 | Lunch | Lunch |
+| 8 | Subject 6 | Subject 6 |
+| 9 | Subject 7 | Subject 7 |
+| 10 | Subject 8 | Subject 8 |
+
 ## Contact
 
 Ask us questions through the Issues tab.
