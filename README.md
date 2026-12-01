@@ -14,7 +14,8 @@ Instructor : Sir Kyle
 
 ## Meeting Schedule
 
-| **Period** | **Monday** | **Tuesday** |
+| Period | Monday | Tuesday |
+|:---:|:---|:---|
 | 1 | Subject 1 | Subject 1 |
 | 2 | Subject 2 | Subject 2 |
 | 3 | Subject 3 | Subject 3 |
@@ -25,7 +26,6 @@ Instructor : Sir Kyle
 | 8 | Subject 6 | Subject 6 |
 | 9 | Subject 7 | Subject 7 |
 | 10 | Subject 8 | Subject 8 |
-
 ## Contact
 
 Ask us questions through the Issues tab.
